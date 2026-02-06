@@ -38,7 +38,8 @@ This project measures the fuel level inside a tank using an ultrasonic sensor an
 ## 📷 Project Images / Results
 <img width="768" height="1344" alt="Gemini_Generated_Image_8ft2sj8ft2sj8ft2" src="https://github.com/user-attachments/assets/99908d9e-22ef-4a70-83c8-e866cd4f87ba" />
 <img width="768" height="1344" alt="Gemini_Generated_Image_ussf72ussf72ussf" src="https://github.com/user-attachments/assets/a5e99631-d23f-48c1-91e9-d62f8bc2ce6a" />
-<img width="768" height="1344" alt="Gemini_Generated_Image_ussf72ussf72ussf" src="https://github.com/user-attachments/assets/99582d74-c11b-416f-9507-f87813552fec" />
+<img width="768" height="1344" alt="Gemini_Generated_Image_ak6vu5ak6vu5ak6v" src="https://github.com/user-attachments/assets/52be75b6-acbd-4515-8aa0-ce095036fb97" />
+
 
 
 
