@@ -48,6 +48,8 @@ This project measures the fuel level inside a tank using an ultrasonic sensor an
 ## 📄 Patent Information
 This project is filed under:  
 **Patent Application Number:** 202341014141
+![ADC fuel indicator patent](https://github.com/user-attachments/assets/abcba713-4376-4fbd-8004-b0e2013751a3)
+
 
 ---
 
