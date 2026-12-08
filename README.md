@@ -6,10 +6,10 @@
   <strong>A microcontroller-driven digital fuel level monitoring system using non-contact ultrasonic sensing and ADC signal processing.</strong>
 </p>
 
-![Patent App No](https://img.shields.io/badge/Patent_App_No-202341014141-ffb703?style=for-the-badge)
-![Domain](https://img.shields.io/badge/Embedded_Systems-Microcontroller-00897B?style=for-the-badge)
-![Sensor](https://img.shields.io/badge/Sensor-Ultrasonic_Level-1E88E5?style=for-the-badge)
-![Processing](https://img.shields.io/badge/Signal-ADC_Filtering-6A1B9A?style=for-the-badge)
+![Patent App No](assets/badge-patent.svg)
+![Domain](assets/badge-domain.svg)
+![Sensor](assets/badge-sensor.svg)
+![Processing](assets/badge-processing.svg)
 
 <p>
   <a href="#-key-features">Features</a> •

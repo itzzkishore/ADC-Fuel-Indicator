@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="28" role="img" aria-label="SIGNAL: ADC FILTERING">
+  <title>SIGNAL: ADC FILTERING</title>
+  <g shape-rendering="crispEdges">
+    <rect width="64" height="28" fill="#555"/>
+    <rect x="64" width="110" height="28" fill="#6A1B9A"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <text transform="scale(.1)" x="320" y="175" textLength="420" fill="#fff">SIGNAL</text>
+    <text transform="scale(.1)" x="1190" y="175" textLength="880" fill="#fff" font-weight="bold">ADC FILTERING</text>
+  </g>
+</svg>

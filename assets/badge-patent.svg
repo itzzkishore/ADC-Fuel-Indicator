@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="28" role="img" aria-label="PATENT APP NO: 202341014141">
+  <title>PATENT APP NO: 202341014141</title>
+  <g shape-rendering="crispEdges">
+    <rect width="106" height="28" fill="#555"/>
+    <rect x="106" width="106" height="28" fill="#ffb703"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <text transform="scale(.1)" x="530" y="175" textLength="840" fill="#fff">PATENT APP NO</text>
+    <text transform="scale(.1)" x="1590" y="175" textLength="840" fill="#090614" font-weight="bold">202341014141</text>
+  </g>
+</svg>
